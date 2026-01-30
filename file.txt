@@ -1,0 +1,16 @@
+#!/bin/bash
+
+tech=techcrush
+# kept techcrush inside a variable named tech
+# this is my first bash script
+# testing my bash code editor
+# am i still on track
+fruits=mango
+#echo $tech and $fruits
+readonly name='hilda'$fruit and $tech and $name
+fruits=("mango" "banana" "orange" "pineapple")
+
+echo ${fruits[0]}
+echo ${fruits[1]}
+echo ${fruits[2]}
+echo ${fruits[3]}
